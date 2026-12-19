@@ -19,7 +19,7 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 - Shared parts include the cable clip nut, lickometer letters, sipper blocker nut and worm, Arduino case, and sensor cases A–C.
 - Print the bottle holder in PETG; the sipper brackets need some flexibility. PLA is suitable for the remaining in-cage parts.
 - **Do not use supports for the bottle holder or cable protectors.** Supports can obstruct their internal passages. Use supports where needed for other parts, including the electronics cases.
-- Print parts in their default orientation. For LIQ HDMI, use a 0.2 mm layer height and 10–20% infill.
+- Print parts in their default orientation. Recommended starting settings: 0.2 mm layer height and 10–20% infill.
 - Laser-cut the protective panel from 1/8-inch clear acrylic using `cad/shared/acrylic-panel.dxf`. The corresponding STL is provided for reference.
 - Editable Shapr3D projects are in `cad/`. Check fit with your cage, bottles and hardware before batch fabrication.
 
