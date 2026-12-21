@@ -2,7 +2,7 @@
 
 Home-cage, two-bottle lickometry hardware for rats (LIQ HDR) and mice (LIQ HDMI), adapted from the original LIQ HD system.
 
-![LIQ HDR installed on a rat cage top](docs/images/rat/view-01.jpg)
+![LIQ HDR installed on a rat cage top](docs/images/rat/cover.jpg)
 
 ## Overview
 
@@ -25,7 +25,7 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 
 ## Assembly & use
 
-![Arduino interface case](docs/images/arduino/view-01.jpg)
+![Arduino interface case](docs/images/arduino/cover.jpg)
 
 ![Sensor unit case and numbered cable positions](docs/images/sensor/view-01.jpg)
 
