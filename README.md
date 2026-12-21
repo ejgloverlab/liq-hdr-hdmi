@@ -44,4 +44,4 @@ Hou, S., Arce Soto, N. M., & Glover, E. J. (2024). *Modeling Alcohol Consumption
 
 Original LIQ HD: [eNeuro, 2023](https://doi.org/10.1523/ENEURO.0506-22.2023) and its upstream repository.
 
-GloverLab-authored materials — CC BY-NC 4.0 International, unless otherwise indicated. See `LICENSE`. Original design listings: [LIQ HDR](https://www.thingiverse.com/thing:6671452), [LIQ HDMI](https://www.thingiverse.com/thing:6916316), and [Arduino & sensor cases](https://www.thingiverse.com/thing:6671460).
+GloverLab-authored materials — CC BY-NC 4.0 International, unless otherwise indicated. See `LICENSE`.
