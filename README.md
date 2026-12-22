@@ -2,14 +2,14 @@
 
 Home-cage, two-bottle lickometry hardware for rats (LIQ HDR) and mice (LIQ HDMI), adapted from the original LIQ HD system.
 
-![LIQ HDR installed on a rat cage top](docs/images/rat/cover.jpg)
+<img src="docs/images/rat/cover.jpg" alt="LIQ HDR installed on a rat cage top" width="500">
 
 ## Overview
 
 - **LIQ HDR (rat):** bottle holder, left/right cable protectors and clips, and a mechanical sipper blocker.
 - **LIQ HDMI (mouse):** adapted bottle holder, cable protector, clips and sipper blocker for standard shoebox mouse cages.
 
-![LIQ HDMI mouse variant (CAD rendering)](docs/images/mouse/view-01.jpg)
+<img src="docs/images/mouse/view-01.jpg" alt="LIQ HDMI mouse variant (CAD rendering)" width="500">
 
 Both variants share Arduino interface and capacitive sensor enclosures, as well as several small hardware parts. The published rat configuration supports up to 18 two-bottle lickometers (36 bottles).
 
@@ -46,8 +46,10 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 <img src="docs/images/mouse/view-04.jpg" alt="Mouse (LIQ HDMI) — additional view 3" width="300">
 
 ### Arduino interface
-![Arduino interface case](docs/images/arduino/cover.jpg)
-<img src="docs/images/arduino/view-02.jpg" alt="Arduino interface — additional view 1" width="300"> <img src="docs/images/arduino/view-03.jpg" alt="Arduino interface — additional view 2" width="300">
+
+<img src="docs/images/arduino/cover.jpg" alt="Arduino interface case" width="300"> <img src="docs/images/arduino/view-02.jpg" alt="Arduino interface — additional view 1" width="300">
+
+<img src="docs/images/arduino/view-03.jpg" alt="Arduino interface — additional view 2" width="300">
 
 ### Sensor unit
 
@@ -55,7 +57,7 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 
 <img src="docs/images/sensor/view-03.jpg" alt="Sensor unit — additional view 3" width="300"> <img src="docs/images/sensor/view-04.jpg" alt="Sensor unit — additional view 4" width="300">
 
-![Sensor unit case and numbered cable positions](docs/images/sensor/view-01.jpg)
+<img src="docs/images/sensor/view-01.jpg" alt="Sensor unit case and numbered cable positions" width="300">
 
 ## Updates
 
