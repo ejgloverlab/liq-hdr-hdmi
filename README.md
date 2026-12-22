@@ -25,12 +25,7 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 
 ## Assembly & use
 
-![Arduino interface case](docs/images/arduino/cover.jpg)
-
-![Sensor unit case and numbered cable positions](docs/images/sensor/view-01.jpg)
-
 - Follow the [published JoVE protocol](https://doi.org/10.3791/67486), particularly Figures 2–6, Supplementary Figure 1 and the materials table, for sensor and Arduino setup, lickometer construction, installation, sipper blockers and operation.
-- For the rat build, the published bottle holder fits 8 mm diameter sipper tubes. Insulate the cage top where needed and make sure the sippers do not touch its metal wires; only the tip should remain accessible past the acrylic panel. Confirm the cable is not pinched by the cage lid.
 - Use the corresponding mouse-specific parts for LIQ HDMI. Check fit and clearance on the intended mouse cage; do not assume every rat-specific dimension applies.
 - Firmware and original LIQ HD construction instructions are maintained in the [upstream LIQ HD repository](https://github.com/nickpetersen93/LIQ_HD). No duplicate firmware is included here.
 
@@ -51,7 +46,7 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 <img src="docs/images/mouse/view-04.jpg" alt="Mouse (LIQ HDMI) — additional view 3" width="300">
 
 ### Arduino interface
-
+![Arduino interface case](docs/images/arduino/cover.jpg)
 <img src="docs/images/arduino/view-02.jpg" alt="Arduino interface — additional view 1" width="300"> <img src="docs/images/arduino/view-03.jpg" alt="Arduino interface — additional view 2" width="300">
 
 ### Sensor unit
@@ -59,6 +54,8 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 <img src="docs/images/sensor/cover.jpg" alt="Sensor unit — additional view 1" width="300"> <img src="docs/images/sensor/view-02.jpg" alt="Sensor unit — additional view 2" width="300">
 
 <img src="docs/images/sensor/view-03.jpg" alt="Sensor unit — additional view 3" width="300"> <img src="docs/images/sensor/view-04.jpg" alt="Sensor unit — additional view 4" width="300">
+
+![Sensor unit case and numbered cable positions](docs/images/sensor/view-01.jpg)
 
 ## Updates
 
