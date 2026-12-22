@@ -34,6 +34,32 @@ Both variants share Arduino interface and capacitive sensor enclosures, as well 
 - Use the corresponding mouse-specific parts for LIQ HDMI. Check fit and clearance on the intended mouse cage; do not assume every rat-specific dimension applies.
 - Firmware and original LIQ HD construction instructions are maintained in the [upstream LIQ HD repository](https://github.com/nickpetersen93/LIQ_HD). No duplicate firmware is included here.
 
+## Additional views
+
+### Rat (LIQ HDR)
+
+<img src="docs/images/rat/view-02.jpg" alt="Rat (LIQ HDR) — additional view 1" width="300"> <img src="docs/images/rat/view-03.jpg" alt="Rat (LIQ HDR) — additional view 2" width="300">
+
+<img src="docs/images/rat/view-04.jpg" alt="Rat (LIQ HDR) — additional view 3" width="300"> <img src="docs/images/rat/view-05.jpg" alt="Rat (LIQ HDR) — additional view 4" width="300">
+
+<img src="docs/images/rat/view-06.jpg" alt="Rat (LIQ HDR) — additional view 5" width="300">
+
+### Mouse (LIQ HDMI)
+
+<img src="docs/images/mouse/cover.jpg" alt="Mouse (LIQ HDMI) — additional view 1" width="300"> <img src="docs/images/mouse/view-03.jpg" alt="Mouse (LIQ HDMI) — additional view 2" width="300">
+
+<img src="docs/images/mouse/view-04.jpg" alt="Mouse (LIQ HDMI) — additional view 3" width="300">
+
+### Arduino interface
+
+<img src="docs/images/arduino/view-02.jpg" alt="Arduino interface — additional view 1" width="300"> <img src="docs/images/arduino/view-03.jpg" alt="Arduino interface — additional view 2" width="300">
+
+### Sensor unit
+
+<img src="docs/images/sensor/cover.jpg" alt="Sensor unit — additional view 1" width="300"> <img src="docs/images/sensor/view-02.jpg" alt="Sensor unit — additional view 2" width="300">
+
+<img src="docs/images/sensor/view-03.jpg" alt="Sensor unit — additional view 3" width="300"> <img src="docs/images/sensor/view-04.jpg" alt="Sensor unit — additional view 4" width="300">
+
 ## Updates
 
 - **2026-12-19:** Consolidated the current rat/mouse CAD exports, common parts and existing illustrations into a single repository. No designs were modified.
